@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Form Submission Result</title>
+</head>
+<body>
+
+  <h2>Form Submission Result</h2>
+  <p id="output"></p>
+
+  <script>
+    // Read query parameters from URL
+    const params = new URLSearchParams(window.location.search);
+
+    const user = params.get("user") || "(no username provided)";
+    const msg  = params.get("msg")  || "(no message provided)";
+
+    // Display them on the page
+    document.getElementById("output").innerHTML =
+      `<strong>Username:</strong> ${user}<br>
+       <strong>Message:</strong> ${msg}`;
+  </script>
+
+</body>
+</html>
